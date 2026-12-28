@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" font-family="Arial, sans-serif">
+<title>Hackathon highlights 2026</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#162847"/><stop offset=".48" stop-color="#0b1529"/><stop offset="1" stop-color="#101b31"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#c77844"/><stop offset=".46" stop-color="#ffedbb"/><stop offset="1" stop-color="#e59a53"/></linearGradient>
+<linearGradient id="bronze"><stop stop-color="#9d503e"/><stop offset=".52" stop-color="#ffbf94"/><stop offset="1" stop-color="#ce7755"/></linearGradient>
+<style>@keyframes shimmer{50%{opacity:.25}}@media(prefers-reduced-motion:no-preference){.spark{animation:shimmer 3s ease-in-out infinite}}</style>
+</defs><g transform="translate(0 0)">
+ <rect x="1" y="1" width="998" height="206" rx="22" fill="url(#sky)" stroke="#2b405c"/>
+ <g transform="translate(106 104)" fill="#ffda98">
+ <circle r="71" fill="#0b1529" stroke="#3c4b63"/>
+ <ellipse rx="89" ry="32" transform="rotate(-28)" fill="none" stroke="#ffda98" opacity=".35"/>
+ <path class="spark" d="M54 -64l2 9 9 2-9 2-2 9-2-9-9-2 9-2Z M-62 26l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+ <circle cx="-51" cy="-42" r="2"/><circle cx="38" cy="48" r="2"/><path d="M-26 -28H-43Q-42 0 -18 2M26 -28H43Q42 0 18 2" stroke="#efb276" stroke-width="6" fill="none"/>
+  <path fill="url(#gold)" d="M-30 -39H30L26 -11Q23 8 5 12V27L20 32V38H-20V32L-5 27V12Q-23 8 -26 -11Z"/>
+  <path fill="#825334" d="M0 -30L4 -22L13 -21L6 -14L8 -5L0 -10L-8 -5L-6 -14L-13 -21L-4 -22Z"/></g>
+ <text x="214" y="45" fill="#79e7d7" font-size="19" font-family="monospace" letter-spacing="2">PROJECT MORPHEUS  ·  2026</text>
+ <text x="212" y="101" fill="#ffda98" font-family="Georgia,serif" font-size="46" font-weight="bold">Fintech Domain Winner</text>
+ <g font-size="25" fill="#e1e7f2"><text x="214" y="144">We competed against 120 teams and built a secure way</text><text x="214" y="176">to verify gig workers’ earnings instantly.</text></g></g><g transform="translate(0 224)">
+ <rect x="1" y="1" width="998" height="206" rx="22" fill="url(#sky)" stroke="#2b405c"/>
+ <g transform="translate(106 104)" fill="#ffc097">
+ <circle r="71" fill="#0b1529" stroke="#3c4b63"/>
+ <ellipse rx="89" ry="32" transform="rotate(-28)" fill="none" stroke="#ffc097" opacity=".35"/>
+ <path class="spark" d="M54 -64l2 9 9 2-9 2-2 9-2-9-9-2 9-2Z M-62 26l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+ <circle cx="-51" cy="-42" r="2"/><circle cx="38" cy="48" r="2"/><path d="M-34 -44H-12L10 -6H-12Z" fill="#458aab"/><path d="M34 -44H12L-10 -6H12Z" fill="#77dace"/>
+  <circle cy="13" r="30" fill="url(#bronze)"/><circle cy="13" r="24" fill="#6c392e"/>
+  <text y="26" font-size="38" text-anchor="middle" font-weight="bold">3</text></g>
+ <text x="214" y="45" fill="#79e7d7" font-size="19" font-family="monospace" letter-spacing="2">HACK BETTER THAN ME  ·  IIIT PUNE  ·  2026</text>
+ <text x="212" y="101" fill="#ffc097" font-family="Georgia,serif" font-size="46" font-weight="bold">2nd Runner-Up</text>
+ <g font-size="25" fill="#e1e7f2"><text x="214" y="144">Our AI companion helps people find learning resources,</text><text x="214" y="176">career opportunities and communities that fit their goals.</text></g></g></svg>

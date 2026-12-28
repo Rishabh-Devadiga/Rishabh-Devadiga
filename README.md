@@ -6,14 +6,11 @@
   <a href="https://github.com/Rishabh-Devadiga?tab=repositories"><img src="./link2.svg" width="27%" alt="All repositories"></a>
 </p>
 
-I'm **Rishabh Devadiga**, an AI & Data Science undergraduate at Smt. Indira Gandhi College of Engineering. I build apps that help people make plans and adapt when things change, from rearranging a trip after a delay to fitting a study plan around a deadline.
+I’m **Rishabh Devadiga**, an AI & Data Science undergraduate at Smt. Indira Gandhi College of Engineering. I’m always building something, and that’s how I keep up with new technology. When a new tool catches my eye, I learn it by putting it to work.
 
 ## Hackathon highlights
 
-| Result | Hackathon | What we built |
-| :--- | :--- | :--- |
-| **🏆 Fintech Domain Winner** | Project Morpheus · 2026 | A system for instant, secure access to verified gig worker earnings. We competed against 120 teams. |
-| **🥉 2nd Runner-Up** | Hack Better Than Me · IIIT Pune · 2026 | A personal growth companion whose AI agents find learning resources, career opportunities and communities based on each person’s goals. |
+![Project Morpheus 2026 · Fintech Domain Winner. We competed against 120 teams and built a secure way to verify gig workers’ earnings instantly. Hack Better Than Me 2026 at IIIT Pune · 2nd Runner-Up. Our AI companion recommends learning resources, career opportunities and communities based on personal goals.](./awards.svg)
 
 ## Featured projects
 
