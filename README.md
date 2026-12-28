@@ -6,30 +6,57 @@
   <a href="https://github.com/Rishabh-Devadiga?tab=repositories"><img src="./link2.svg" width="27%" alt="All repositories"></a>
 </p>
 
-I'm **Rishabh**, an AI &amp; Data Science undergraduate. I build learning tools, recommendation systems and dashboards. My favorite part is turning a model’s output into something someone can explore, whether that’s a study plan or a list of movies for tonight.
+I'm **Rishabh Devadiga**, an AI & Data Science undergraduate at Smt. Indira Gandhi College of Engineering. I build apps that help people make plans and adapt when things change, from rearranging a trip after a delay to fitting a study plan around a deadline.
+
+## Hackathon highlights
+
+| Result | Hackathon | What we built |
+| :--- | :--- | :--- |
+| **🏆 Fintech Domain Winner** | Project Morpheus · 2026 | A system for instant, secure access to verified gig worker earnings. We competed against 120 teams. |
+| **🥉 2nd Runner-Up** | Hack Better Than Me · IIIT Pune · 2026 | A personal growth companion whose AI agents find learning resources, career opportunities and communities based on each person’s goals. |
+
+## Featured projects
+
+### WanderAI · Travel planning and trip management
+
+Travelers describe their preferences in the Android app. WanderAI builds a personalized itinerary and helps them find hotels and transport. If a disruption affects the trip, the dashboard shows operators a revised plan for approval.
+
+The backend extracts preferences from natural language and switches AI providers if one becomes unavailable.
+
+**Built with** React, Capacitor, FastAPI and PostgreSQL
+
+[Android app](https://github.com/Rishabh-Devadiga/WanderAI-Mobile) · [Operator dashboard](https://github.com/Rishabh-Devadiga/Operator-Web) · [Backend](https://github.com/Rishabh-Devadiga/WanderAI-Backend)
+
+---
+
+### Saarthi.AI · Personal learning planner
+
+Learners enter a career goal, their current skill level, available study time and a deadline. Saarthi builds a roadmap with recommended videos and a time estimate for each topic.
+
+Quizzes and mock interviews help learners check their understanding. An AI mentor uses their progress to suggest what to practice next.
+
+**Built with** CrewAI, Gemini, FastAPI, PostgreSQL, React and TypeScript
+
+[Try Saarthi](https://saarthi-ai-ochre.vercel.app) · [Watch the demo](https://youtu.be/1ZQDnz98nH4) · [Source code](https://github.com/Rishabh-Devadiga/Saarthi.AI)
+
+### Data science and analytics
+
+| Project | What it does |
+| :--- | :--- |
+| [Supply Chain Analytics](https://github.com/Rishabh-Devadiga/Supply-Chain-PowerBi) | Tracks inventory and supply chain performance in interactive Power BI dashboards built from Excel data. |
+| [Loan Default Prediction](https://github.com/Rishabh-Devadiga/AI-Loan-Default-Prediction-) | Prepares loan data, engineers features and compares default prediction models with scikit-learn. |
+| [AgriIntel AI](https://github.com/Rishabh-Devadiga/AgriIntel-AI) | Turns model predictions into farming recommendations in a Streamlit app. |
+| [Movie Recommender](https://github.com/Rishabh-Devadiga/Movie-recommender-app) | Ranks similar movies using TF-IDF and cosine similarity, then retrieves movie details from TMDB. |
 
 ![My toolkit · Python, C++, TypeScript, PostgreSQL, Git, NumPy, pandas, scikit-learn, Streamlit, Gemini, CrewAI, n8n, LangGraph, LangChain, FastAPI, React, Vite, Tailwind and SQL](./toolkit.svg)
 
+## GitHub activity
+
 [![Monthly GitHub contributions · The final month shows activity through the date displayed.](./contributions.svg)](https://github.com/Rishabh-Devadiga?tab=overview)
- 
-[Download the interactive 3D chart](https://github.com/Rishabh-Devadiga/Rishabh-Devadiga/raw/HEAD/contributions.html) · Open the saved HTML file in a browser to rotate and zoom.
 
-## Featured work
+[Download the 3D chart](https://github.com/Rishabh-Devadiga/Rishabh-Devadiga/raw/HEAD/contributions.html) and open it in a browser to rotate, zoom or select a month.
 
-### [Saarthi.AI](https://github.com/Rishabh-Devadiga/Saarthi.AI) · Personal learning planner
-
-Tell Saarthi your career goal, what you already know, how much time you have each week and when you want to finish. A team of AI agents uses those constraints to build a personalized learning roadmap.
-
-I used **CrewAI and Gemini** for planning, **FastAPI and PostgreSQL** for the backend, and **React and TypeScript** for the interface.
-
-| Project | What I built | Tools |
-| :--- | :--- | :--- |
-| [Supply Chain Analytics](https://github.com/Rishabh-Devadiga/Supply-Chain-PowerBi) | Interactive dashboards for tracking inventory and supply chain performance. | Power BI, Excel |
-| [Loan Default Prediction](https://github.com/Rishabh-Devadiga/AI-Loan-Default-Prediction-) | A workflow to prepare loan data, engineer features and evaluate default prediction models. | Python, pandas, scikit-learn |
-| [AgriIntel AI](https://github.com/Rishabh-Devadiga/AgriIntel-AI) | A farming app that turns model predictions into recommendations for growers. | Streamlit, pandas, scikit-learn |
-| [Movie Recommender](https://github.com/Rishabh-Devadiga/Movie-recommender-app) | A movie finder that ranks similar titles using TF-IDF and cosine similarity. | Streamlit, scikit-learn, TMDB API |
-
-## Recent public work
+### Recently updated repositories
 
 <!-- recent:start -->
 
