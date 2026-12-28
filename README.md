@@ -1,86 +1,38 @@
-# Hi there, I'm Rishabh Devadiga
+![Rishabh Devadiga · AI and Data Science](./banner.svg)
 
-## About Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/rishabh-devadiga-6584b5302/"><img src="./link0.svg" width="27%" alt="LinkedIn"></a>
+  <a href="mailto:devadigarishabh@gmail.com"><img src="./link1.svg" width="27%" alt="Email me"></a>
+  <a href="https://github.com/Rishabh-Devadiga?tab=repositories"><img src="./link2.svg" width="27%" alt="All repositories"></a>
+</p>
 
-I'm an Artificial Intelligence & Data Science undergraduate passionate about building intelligent systems, solving real-world problems with data, and continuously improving my technical skills.
+I'm **Rishabh**, an AI &amp; Data Science undergraduate. I build learning tools, recommendation systems and dashboards. My favorite part is turning a model’s output into something someone can explore, whether that’s a study plan or a list of movies for tonight.
 
-I enjoy working across the entire data science pipeline, from collecting and cleaning data to building machine learning models and developing interactive applications. I believe in learning by building, which is why I regularly create projects and document my progress on GitHub.
+![My toolkit · Python, C++, TypeScript, PostgreSQL, Git, NumPy, pandas, scikit-learn, Streamlit, Gemini, CrewAI, n8n, LangGraph, LangChain, FastAPI, React, Vite, Tailwind and SQL](./toolkit.svg)
 
----
+[![Monthly GitHub contributions · The final month shows activity through the date displayed.](./contributions.svg)](https://github.com/Rishabh-Devadiga?tab=overview)
+ 
+[Download the interactive 3D chart](https://github.com/Rishabh-Devadiga/Rishabh-Devadiga/raw/HEAD/contributions.html) · Open the saved HTML file in a browser to rotate and zoom.
 
-## Tech Stack
+## Featured work
 
-### Programming Languages
-- Python
-- SQL
-- C++
+### [Saarthi.AI](https://github.com/Rishabh-Devadiga/Saarthi.AI) · Personal learning planner
 
-### Data Science & Machine Learning
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
+Tell Saarthi your career goal, what you already know, how much time you have each week and when you want to finish. A team of AI agents uses those constraints to build a personalized learning roadmap.
 
-### Data Analytics
-- Microsoft Excel
-- Power BI
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Data Visualization
+I used **CrewAI and Gemini** for planning, **FastAPI and PostgreSQL** for the backend, and **React and TypeScript** for the interface.
 
-### Development Tools
-- Streamlit
-- Git
-- GitHub
+| Project | What I built | Tools |
+| :--- | :--- | :--- |
+| [Supply Chain Analytics](https://github.com/Rishabh-Devadiga/Supply-Chain-PowerBi) | Interactive dashboards for tracking inventory and supply chain performance. | Power BI, Excel |
+| [Loan Default Prediction](https://github.com/Rishabh-Devadiga/AI-Loan-Default-Prediction-) | A workflow to prepare loan data, engineer features and evaluate default prediction models. | Python, pandas, scikit-learn |
+| [AgriIntel AI](https://github.com/Rishabh-Devadiga/AgriIntel-AI) | A farming app that turns model predictions into recommendations for growers. | Streamlit, pandas, scikit-learn |
+| [Movie Recommender](https://github.com/Rishabh-Devadiga/Movie-recommender-app) | A movie finder that ranks similar titles using TF-IDF and cosine similarity. | Streamlit, scikit-learn, TMDB API |
 
----
+## Recent public work
 
-## 📂 Featured Projects
+<!-- recent:start -->
 
-### Saarthi.AI — AI-Powered Personal Learning Platform
-Built a multi-agent AI learning platform using CrewAI, Gemini, and FastAPI that collects a user's career goal, current skill
-level, available time, and target deadline to generate a personalized learning roadmap.
+[Browse repositories by latest push →](https://github.com/Rishabh-Devadiga?tab=repositories&sort=pushed)
 
-**Tech Stack:** 
-- AI / Agentic AI: Python, CrewAI, Google Gemini
-- Backend: FastAPI, SQLAlchemy, PostgreSQL
-- Frontend: React, TypeScript, Vite, Tailwind CSS
-
----
-
-### Supply Chain Analytics Dashboard
-Built interactive Power BI dashboards to visualize supply chain performance, inventory metrics, and business insights.
-
-**Tech Stack:** Power BI, Excel
-
----
-### AI Loan Default Prediction
-Developed machine learning models to predict loan defaults through data preprocessing, feature engineering, and model evaluation.
-
-**Tech Stack:** Python, Scikit-learn, Pandas
-
----
-
-### AgriIntel AI
-An AI-powered agriculture platform that helps farmers make informed decisions through intelligent insights, predictive analytics, and data-driven recommendations.
-
-**Tech Stack:** Python, Streamlit, Pandas, Scikit-learn
-
----
-
-### Movie Recommendation System
-A content-based movie recommendation system built using TF-IDF and Cosine Similarity with TMDB API integration.
-
-**Tech Stack:** Python, Streamlit, Scikit-learn, Pandas, TMDB API
-
----
-
-## 🌐 Connect with Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/rishabh-devadiga-6584b5302/
-- 📧 Email: devadigarishabh@gmail.com
-
----
-
+<!-- recent:end -->
