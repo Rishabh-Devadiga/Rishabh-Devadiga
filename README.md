@@ -57,6 +57,11 @@ Quizzes and mock interviews help learners check their understanding. An AI mento
 
 <!-- recent:start -->
 
-[Browse repositories by latest push →](https://github.com/Rishabh-Devadiga?tab=repositories&sort=pushed)
+| Project | Main language | Last push (UTC) |
+| :--- | :--- | ---: |
+| [Saarthi.AI](https://github.com/Rishabh-Devadiga/Saarthi.AI) | Python | 2026-11-09 |
+| [WanderAI-Mobile](https://github.com/Rishabh-Devadiga/WanderAI-Mobile) | TypeScript | 2026-10-13 |
+| [AgriIntel-AI](https://github.com/Rishabh-Devadiga/AgriIntel-AI) | Jupyter Notebook | 2026-10-05 |
+| [AI-Loan-Default-Prediction-](https://github.com/Rishabh-Devadiga/AI-Loan-Default-Prediction-) | Jupyter Notebook | 2026-10-04 |
 
 <!-- recent:end -->
